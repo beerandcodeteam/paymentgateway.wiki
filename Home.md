@@ -3,7 +3,7 @@ Caso tenha o interesse de contribuir para o projeto, este documento lhe fornecer
 
 #### Documentos:
 
-Os documentos abaixo estão organizado em ordem sequencial, levando em consideração que você deseja contribuir com o projeto.
+Os documentos abaixo estão organizado em ordem sequencial, levando em consideração que você tenha algo a propor/reportar. Caso apenas queira contribuir resolvendo as issues abertas, desconsidere o passo 1.
 
 |    | **Páginas**                                                                                                         | **Status**          |
 |----|---------------------------------------------------------------------------------------------------------------------|---------------------|
