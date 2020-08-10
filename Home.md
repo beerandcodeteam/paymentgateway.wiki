@@ -7,7 +7,7 @@ Aqui você encontrará informações a respeito das diretrizes e padrões adotad
 |----|---------------------------------------------------------------------------------------------------------------------|---------------------|
 | 1. | [Padrão de Código e Commit](https://github.com/beerandcodeteam/paymentgateway/wiki/PADRAO-DE-CODIGO-E-COMMIT)       |  Publicado          |
 | 2. | Fluxo de desenvolvimento com Git                                                                                    |  Em desenvolvimento |
-|    |                                                                                                                     |                     |
+| 3. | Reportar bugs ou Propor alterações/novas funcionalidades                                                            |  Em desenvolvimento |
 
 
 #### Meeting:
