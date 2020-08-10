@@ -7,9 +7,9 @@ Os documentos abaixo estão organizado em ordem sequencial, levando em considera
 
 |    | **Páginas**                                                                                                         | **Status**          |
 |----|---------------------------------------------------------------------------------------------------------------------|---------------------|
-| 1. | Reportar bugs ou Propor alterações/novas funcionalidades (Criando uma issue)                                        |  Em desenvolvimento |
+| 1. | Reportar bugs ou Propor alterações/novas funcionalidades (Criando uma issue)                                        |  não iniciado       |
 | 2. | [Fluxo de desenvolvimento com Git](https://github.com/beerandcodeteam/paymentgateway/wiki/Workflow)                 |  Em desenvolvimento |
-| 3. | [Padrão de Código e Commit](https://github.com/beerandcodeteam/paymentgateway/wiki/PADRAO-DE-CODIGO-E-COMMIT)       |  Publicado          |
+| 3. | [Padrão de Código e Commit](https://github.com/beerandcodeteam/paymentgateway/wiki/PADRAO-DE-CODIGO-E-COMMIT)       |  Em desenvolvimento |
 
 
 #### Meeting:
