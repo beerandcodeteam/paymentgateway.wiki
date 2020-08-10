@@ -212,7 +212,7 @@ OBS.: o escopo está opcional, pois quando for um novo recurso (feat) pode ser q
 | \Neos\Foo\Controller\StandardController | StandardController   | Um controller padrão                          |
 | \Neos\Flow\Objects\ObjectManager        | ObjectManager        | Classe pertencente ao escopo de *Objects*     |
 
-### *Edge Cases*
+#### *Edge Cases*
 
 | **Forma Não Qualificada**          | **Forma Qualificada**                         | **Observações**                                                                                 |
 |------------------------------------|-----------------------------------------------|-------------------------------------------------------------------------------------------------|
