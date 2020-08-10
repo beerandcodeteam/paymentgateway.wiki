@@ -1,22 +1,28 @@
-## PADRÃO DE CÓDIGO E COMMIT
-
-#### Referências:
-- https://flowframework.readthedocs.io/en/stable/TheDefinitiveGuide/PartV/CodingGuideLines/PHP.html
-- https://github.com/PhpGt/StyleGuide
-
 Este guia descreve o estilo de codificação PHP para a colaboração no projeto Payment Gateway da comunidade Beer And Code.
 É provável que desenvolvedores e equipes individuais tenham suas próprias visões fortes sobre determinados estilos de codificação, portanto esse conjunto de documentos deve ser visto como um guia, não um livro de regras. Dito isto, tudo o que está documentado aqui é a preferência dos desenvolvedores principais, portanto, considere os pontos antes de enviar solicitações pull requests (PR).
 O objetivo deste documento é ajudar a orientar o estilo das contribuições de código para manter um estilo consistente no repositório, definir e justificar as decisões tomadas dentro dele.
 
  ### SUMÁRIO
-| 1. | [Padrão de Código e Commit](#padronizaÇÃo-em-mensagens-de-commit)        |
-|----|--------------------------------------------------------------------------|
-| 2. | Fluxo de desenvolvimento com Git                                         |
-|    |                                                                          |
+- [Quanto ao Codigo](#quanto-ao-codigo)
+  * [Conceitos Gerais](#conceitos-gerais)
+  * [Indentacao](#indentacao)
+  * [Chaves e Colchetes](#chaves-e-colchetes)
+  * [Espacos](#espacos)
+  * [Diretorios, Arquivos e Namespaces](#diretorios-arquivos-e-namespaces)
+  * [Classes](#classes)
+  * [Comentarios](#comentarios)
+  * [Estrutura de Dados](#estrutura-de-dados)
+- [Quanto aos Commits](#quanto-aos-commits)
+- [Exemplos](#exemplos)
+  * [Nomeacao incorreta de Namespaces e Classes](#nomeacao-incorreta-de-namespaces-e-classes)
+  * [Nomeacao correta de Namespaces e Classes](#nomeacao-correta-de-namespaces-e-classes)
+  * [Edge Cases](#edge-cases)
+- [Referencias](#referencias)
+  
 
 
 
-### PADRONIZAÇÃO DE CODIFICAÇÃO
+### QUANTO AO CODIGO
 O código de exemplo a seguir mostra uma visão geral do estilo proposto neste guia:
    
 ```php
@@ -110,7 +116,7 @@ O código de exemplo a seguir mostra uma visão geral do estilo proposto neste g
 - Evite chamar funções no namespace global
 - Os códigos de programação, variáveis e funções deverão ser escritos em inglês
 
-#### INDENTAÇÃO E ESPAÇO EM BRANCO
+#### INDENTACAO
 - Use 4 espaços ao invés de tabulação (PSR-12)
 - Evite blocos de código com "dupla indentação" onde nenhuma indentação é necessária para facilitar a leitura
 - Não deixe espaços em branco no final das linhas
@@ -124,14 +130,14 @@ O código de exemplo a seguir mostra uma visão geral do estilo proposto neste g
 - Os condicionais entre colchetes não devem obter indentação extra ao quebrar em linhas separadas
 - Nunca deixe declarações condicionais sem restrições ou sem indentação
 
-#### ESPAÇOS
+#### ESPACOS
 - Nenhum espaço extra deve ser colocado após uma palavra-chave da estrutura de controle ou nome da função
 - Os colchetes de abertura não devem ter espaço depois; os colchetes de fechamento não devem ter espaço antes
 - Vírgulas que separam listas de variáveis devem ter um espaço ou nova linha depois, sem espaço em branco antes
 - Um espaço deve envolver operadores binários e ternários, mas não unários
 - Um espaço deve envolver todos os operadores de tipo
 
-#### DIRETÓRIOS, ARQUIVOS E NAMESPACES
+#### DIRETORIOS, ARQUIVOS E NAMESPACES
 - Diretórios e arquivos devem ser mapeados para namespace ou web (view)
 - Os espaços para nome devem ser mapeados para os caminhos de arquivo, conforme PSR-4
 - Arquivos e diretórios devem estar em minúsculas com hífen onde não forem mapeados para namespace
@@ -149,7 +155,7 @@ O código de exemplo a seguir mostra uma visão geral do estilo proposto neste g
 - Todos os métodos devem definir seu tipo de retorno sempre que possível
 - Os métodos devem evitar ficar mais de 20-50 linhas
 
-#### COMENTÁRIOS
+#### COMENTARIOS
 - Se possível evite comentários, pois um um bom código não precisa de comentários (se possível leia o livro Código Limpo)
 - Para comentários embutidos, devem ser usados comentários com barra dupla (//)
 - Comentários embutidos não devem ter indentação, começando na coluna 1
@@ -164,7 +170,7 @@ O código de exemplo a seguir mostra uma visão geral do estilo proposto neste g
 - Mova arrays associativos para um object com getter / setter sempre que possível
 - Classes estáticas devem ser usadas apenas quando verdadeiramente não tiverem estado
 
-### PADRONIZAÇÃO EM MENSAGENS DE COMMIT
+### QUANTO AOS COMMITS
 - A princípio vamos trabalhar apenas com feat (feature, novo recurso) e fix (hotfix, correção de problemas) 
 - O título (primeira linha do commit) deverá estar no imperativo (adiciona) e não adicionado.
 - A mensagem do commit deverá ser obrigatoriamente em português, conforme definido por todos em live
@@ -184,146 +190,37 @@ Resolve a issue #132
 
 OBS.: o escopo está opcional, pois quando for um novo recurso (feat) pode ser que entre vários arquivos, inviabilizando informar todos no escopo.
 
-### ATENÇÃO ESPECIAL PARA NOMEAÇÃO DE CLASSES E NAMESPACES
+### EXEMPLOS
 
-### Nomeação incorreta de namespaces e classes
+#### Nomeacao incorreta de Namespaces e Classes
 
-<table class="table">
-    <thead>
-        <tr>
-            <th>
-                Nome completo da classe 
-            </th>
-            <th>
-                Nome não qualificado 
-            </th>
-            <th>
-                Observações
-            </th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>\Neos\Flow\Session\Php </td>
-            <td>Php</td>
-            <td>A classe não é uma representação do PHP</td>
-        </tr>
-        <tr>
-            <td>\Neos\Cache\Backend\File </td>
-            <td>Php</td>
-            <td>A classe não é uma representação do PHP</td>
-        </tr>
-        <tr>
-            <td>\Neos\Flow\Session\Php </td>
-            <td>File</td>
-            <td>A classe não representa um arquivo!</td>
-        </tr>
-        <tr>
-            <td>\Neos\Flow\Session\Interface </td>
-            <td>Interface</td>
-            <td>Não permitido, "Interface" é uma palavra-chave reservada</td>
-        </tr>
-        <tr>
-            <td>\Neos\Foo\Controller\Default </td>
-            <td>Default</td>
-            <td>Não permitido, "Default" é uma palavra-chave reservada</td>
-        </tr>
-        <tr>
-            <td>\Neos\Flow\Objects\Manager </td>
-            <td>Manager</td>
-            <td>Apenas "Manager" é muito confuso</td>
-        </tr>
-    </tbody>
-</table>
+| **Nome Completo da Classe**  | **Nome Não Qualificado** | **Observações**                                           |
+|------------------------------|--------------------------|-----------------------------------------------------------|
+| \Neos\Flow\Session\Php       | Php                      | A classe não é uma representação do PHP                   |
+| \Neos\Cache\Backend\File     | File                     | A classe não representa um arquivo                        |
+| \Neos\Flow\Session\Interface | Interface                | **Interface** é uma palavra-chave reservada               |
+| \Neos\Foo\Controller\Default | Default                  | **Default** é uma palavra-chave reservada                 |
+| \Neos\Flow\Objects\Manager   | Manager                  | Nome de classe não especifica de forma clara seu objetivo |
 
-### Nomeação correta de namespaces e classes
+#### Nomeacao correta de Namespaces e Classes
 
-<table class="table">
-    <thead>
-        <tr>
-            <th>
-                Nome completo da classe
-            </th>
-            <th>
-                Nome qualificado
-            </th>
-            <th>
-                Observações
-            </th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>\Neos\Flow\Session\PhpSession</td>
-            <td>PhpSession</td>
-            <td>Essa é uma sessão PHP</td>
-        </tr>
-        <tr>
-            <td>\Neos\Flow\Cache\Backend\FileBackend </td>
-            <td>FileBackend</td>
-            <td>Um arquivo de back-end</td>
-        </tr>
-        <tr>
-            <td>\Neos\Flow\Session\SessionInterface </td>
-            <td>SessionInterface</td>
-            <td>Um controlador padrão</td>
-        </tr>
-        <tr>
-            <td>\Neos\Foo\Controller\StandardController</td>
-            <td>StandardController</td>
-            <td>Não permitido, "Interface" é uma palavra-chave reservada</td>
-        </tr>
-        <tr>
-            <td>\Neos\Flow\Objects\ObjectManager</td>
-            <td>ObjectManager</td>
-            <td>"ObjectManager" é mais claro</td>
-        </tr>
-        <tr>
-            <td>\Neos\Flow\Objects\Manager </td>
-            <td>Manager</td>
-            <td>Apenas "Manager" é muito confuso</td>
-        </tr>
-    </tbody>
-</table>
+| **Nome Completo da Classe**             | **Nome Qualificado** | **Observações**                               |
+|-----------------------------------------|----------------------|-----------------------------------------------|
+| \Neos\Flow\Session\PhpSession           | PhpSession           | Essa é uma sessão PHP                         |
+| \Neos\Cache\Backend\FileBackend         | FileBackend          | Uma classe pertencente ao escopo de *Backend* |
+| \Neos\Flow\Session\SessionInterface     | SessionInterface     | Interface para sessões                        |
+| \Neos\Foo\Controller\StandardController | StandardController   | Um controller padrão                          |
+| \Neos\Flow\Objects\ObjectManager        | ObjectManager        | Classe pertencente ao escopo de *Objects*     |
 
-### “Edge cases” na nomeação de namespaces e classes
+### *Edge Cases*
 
-<table class="table">
-    <thead>
-        <tr>
-            <th>
-                Nome completo da classe
-            </th>
-            <th>
-                Nome qualificado
-            </th>
-            <th>
-                Observações
-            </th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>\Neos\Flow\Mvc\ControllerInterface</td>
-            <td>ControllerInterface</td>
-            <td>Conseqüentemente, a interface pertence a todos os controladores no sub namespace Controller</td>
-        </tr>
-        <tr>
-            <td>\Neos\Flow\Mvc\Controller\ControllerInterface</td>
-            <td></td>
-            <td>Bem melhor!</td>
-        </tr>
-        <tr>
-            <td>\Neos\Cache\AbstractBackend</td>
-            <td>AbstractBackend</td>
-            <td>O mesmo aqui: na realidade, essa classe pertence aos back-ends</td>
-        </tr>
-        <tr>
-            <td>\Neos\Cache\Backend\AbstractBackend</td>
-            <td></td>
-            <td>Bem melhor!</td>
-        </tr>
-    </tbody>
-</table>
+| **Forma Não Qualificada**          | **Forma Qualificada**                         | **Observações**                                                                                 |
+|------------------------------------|-----------------------------------------------|-------------------------------------------------------------------------------------------------|
+| \Neos\Flow\Mvc\ControllerInterface | \Neos\Flow\Mvc\Controller\ControllerInterface | Uma vez que se trata de uma interface concernente a todos os arquivos do namespace *Controller* |
+| \Neos\Cache\AbstractBackend        | \Neos\Cache\Backend\AbstractBackend           | Uma vez que se trata de uma interface concernente a todos os arquivos do namespace *Backend*    |
 
 Observação: Ao especificar nomes de classe para PHP, sempre faça referência ao espaço para nome global dentro do código no espaço de nomes usando uma barra invertida à esquerda. Ao fazer referência a um nome de classe dentro de uma string (por exemplo, dado ao método get do ObjectManager, em expressões pointcut ou em arquivos YAML), nunca use uma barra invertida à esquerda. Isso segue a noção nativa do PHP de nomes em strings sempre sendo vistos como totalmente qualificados.
+
+#### REFERENCIAS
+- https://flowframework.readthedocs.io/en/stable/TheDefinitiveGuide/PartV/CodingGuideLines/PHP.html
+- https://github.com/PhpGt/StyleGuide
