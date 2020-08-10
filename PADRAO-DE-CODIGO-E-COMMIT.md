@@ -2,7 +2,7 @@ Este guia descreve o estilo de codificação PHP para a colaboração no projeto
 É provável que desenvolvedores e equipes individuais tenham suas próprias visões fortes sobre determinados estilos de codificação, portanto esse conjunto de documentos deve ser visto como um guia, não um livro de regras. Dito isto, tudo o que está documentado aqui é a preferência dos desenvolvedores principais, portanto, considere os pontos antes de enviar solicitações pull requests (PR).
 O objetivo deste documento é ajudar a orientar o estilo das contribuições de código para manter um estilo consistente no repositório, definir e justificar as decisões tomadas dentro dele.
 
- ### SUMÁRIO
+ ### SUMARIO
 - [Quanto ao Codigo](#quanto-ao-codigo)
   * [Conceitos Gerais](#conceitos-gerais)
   * [Indentacao](#indentacao)
